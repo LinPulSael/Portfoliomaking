@@ -1,0 +1,109 @@
+body {background: rgba(158, 236, 255, 0.5); margin:0;} /* 전체적인 마진 값을 0으로 시작 */ 
+
+
+#header
+{
+    background : black; color:white; text-align: center; opacity:0.8;
+    padding: 1.5em 1em;  height: auto; font-size:2em;
+}
+
+#menubar 
+{
+    background : #222; opacity:0.8; 
+    position:relative; z-index:10;
+}
+            
+.menu 
+{
+    list-style:none; display:flex; justify-content:center; 
+    margin:0; padding:0; color:black;
+}
+
+.menu-item 
+{
+    position:relative; padding:1em 2em; margin-left:10%; margin-right:10%; 
+    justify-content:center; color:white; cursor:pointer; z-index:20;
+}
+
+.menu-item:hover 
+{
+    background : #555;
+}
+
+.submenu 
+{
+    display:none; position:absolute;
+    top:100%; left:0; background:#444; list-style:none;
+    padding:0; min-width:220px; z-index:1000;text-align:center;
+}
+            
+.submenu li 
+{
+    padding:0.8em 0; color:white; width:100%;
+    box-sizing:border-box;
+}
+
+.submenu li:hover
+{
+    background:#666;
+}
+            
+.menu-item:hover .submenu
+{
+    display:block;
+}
+
+#main 
+{
+    display:flex; 
+    padding:3em 1em; 
+}
+
+#maindiv img 
+{
+    max-width: 225px; height: auto;
+    border-radius : 50%; border:3px solid #222; box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    margin-right:65em; margin-left:3.5em;
+}
+
+#mainintro 
+{
+    max-width: 350px; height: auto;
+    margin-left:-60em; margin-top:30px;
+}
+
+#mainintro p 
+{
+    line-height:2.5;
+}
+
+#school 
+{
+    margin-left:6em;
+
+}
+
+#schooltable, #certificationtable, #schooltable th, #schooltable td, #certificationtable th, #certificationtable td
+{
+    
+    padding-left: 1em;
+    background : #3F51B5; opacity:0.8; color: white;
+    text-align:center;  
+    margin-left:-10px;
+    width:650px;
+}
+
+#schooltable tr, #certificationtable tr
+{
+    width:90%;
+    
+}
+
+#footerContact
+{
+    background:black; color:white; text-align:center; opacity:0.8;
+    padding : 1em 5em; font-size : 1em;
+    display:fixed; bottom:0; width:100%; 
+    margin-top: 5em; height: 8em;
+    line-height:2.0;
+}
